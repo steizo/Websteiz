@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Majengo Hamburger Shop | Kisumu</title>
+    <style>
+        /* Animated Purple Gradient Background */
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(-45deg, #2e004e, #6a0dad, #8e44ad, #2c003e);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            color: #2d3436;
+            line-height: 1.6;
+        }
+
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        nav {
+            background: rgba(0, 0, 0, 0.8);
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            text-align: center;
+            border-bottom: 2px solid #f1c40f;
+        }
+
+        nav a {
+            color: #f1c40f;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        .main-card {
+            max-width: 900px;
+            margin: 30px auto;
+            background: rgba(255, 255, 255, 0.98);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+        }
+
+        /* Burger Menu Section - Fixed Images */
+        .burger-grid {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .burger-item {
+            flex: 1;
+            text-align: center;
+        }
+
+        .burger-item img {
+            width: 100%;
+            height: 180px; 
+            object-fit: cover;
+            border-radius: 15px;
+            border: 4px solid #6a0dad;
+            transition: transform 0.3s ease;
+        }
+
+        .burger-item img:hover {
+            transform: scale(1.05);
+        }
+
+        h1 { color: #4b0082; text-align: center; }
+
+        fieldset {
+            border: 2px solid #6a0dad;
+            border-radius: 12px;
+            padding: 25px;
+            margin-top: 20px;
+            background: #fdfaff;
+        }
+
+        legend {
+            font-weight: bold;
+            background: #6a0dad;
+            color: #fff;
+            padding: 5px 20px;
+            border-radius: 20px;
+        }
+
+        aside {
+            background: #f3e5f5;
+            padding: 20px;
+            border-left: 6px solid #f1c40f;
+            border-radius: 0 10px 10px 0;
+            margin-top: 20px;
+        }
+
+        .btn-download {
+            display: inline-block;
+            background: #6a0dad;
+            color: white;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            margin-top: 20px;
+            transition: background 0.3s;
+        }
+
+        .btn-download:hover { background: #4b0082; }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#menu">Our Menu</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="main-card">
+    <header id="home">
+        <h1>Majengo Hamburger Shop</h1>
+        <p style="text-align:center;"><em>Premium Flavors of Kisumu City — Established 2006</em></p>
+    </header>
+
+    <div class="burger-grid" id="menu">
+        <div class="burger-item">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=500" alt="Classic Beef Burger">
+            <p><strong>Majengo Classic Beef</strong></p>
+        </div>
+        <div class="burger-item">
+            <img src="https://images.unsplash.com/photo-1625813506062-0aeb1d7a094b?q=80&w=500" alt="Crispy Chicken Burger">
+            <p><strong>Crispy Lake Chicken</strong></p>
+        </div>
+        <div class="burger-item">
+            <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?q=80&w=500" alt="Spicy Cheeseburger">
+            <p><strong>Spicy Kisumu Heat</strong></p>
+        </div>
+    </div>
+
+    <section id="about">
+        <fieldset>
+            <legend>Our Heritage Since January 2006</legend>
+            <p>
+                Majengo Hamburger Shop opened its doors in <strong>January 2006</strong> with a vision to revolutionize the fast-food scene in Kisumu City. For nearly two decades, we have remained a cornerstone of the Majengo district, serving thousands of hungry customers with our secret flame-grilled techniques. Our journey began with a single grill and a commitment to using only the finest local ingredients sourced directly from the shores of Lake Victoria.
+            </p>
+            <p>
+                Every burger we serve today carries the legacy of that first day in 2006. We take immense pride in our community, providing jobs and supporting local farmers. Our signature recipes have been refined over the years, but the core flavor remains the same: bold, fresh, and unmistakably Kisumu.
+            </p>
+            <p>
+                We invite you to experience the passion that has kept us running for almost 20 years. From our hand-pressed patties to our daily-baked artisan buns, every detail is crafted to perfection. Thank you for being part of the Majengo family.
+            </p>
+
+            <h3 style="color: #6a0dad;">Why Majengo Burgers?</h3>
+            <ol>
+                <li>Original 2006 secret seasoning. <br> <em>A unique lakeside blend.</em></li>
+                <li>100% Fresh ingredients. <br> <em>No preservatives, just flavor.</em></li>
+                <li>Fast Delivery via 254769811391. <br> <em>Hot and fresh to your door.</em></li>
+            </ol>
+        </fieldset>
+    </section>
+
+    <section id="contact">
+        <details>
+            <summary style="font-weight: bold; cursor: pointer; color: #4b0082; padding: 10px;">
+                Show Address & Call 254769811391
+            </summary>
+            <aside>
+                <h3>Find Us in Kisumu</h3>
+                <address>
+                    Majengo Hamburger Shop<br>
+                    Majengo District, Main Highway<br>
+                    Kisumu City, Kenya<br><br>
+                    <strong>Phone:</strong> 254769811391<br>
+                    <strong>Email:</strong> hello@majengoburgers.co.ke
+                </address>
+                <p>Call us today at <strong>254769811391</strong> for reservations or bulk orders!</p>
+            </aside>
+        </details>
+    </section>
+
+    <div style="text-align: center; margin-top: 30px;">
+        <p>Moving our operations? Download the menu migration data below:</p>
+        <a href="#" class="btn-download" download>Download Menu Migration (PDF)</a>
+    </div>
+</div>
+
+<footer style="text-align: center; color: #f1c40f; padding: 30px; font-weight: bold;">
+    &copy; 2026 Majengo Hamburger Shop Kisumu | Call Us: 254769811391
+</footer>
+
+</body>
+</html>
